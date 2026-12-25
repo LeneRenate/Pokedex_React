@@ -4,7 +4,7 @@ import { fetchPokemon, fetchSpecies } from "../api/axiosPokeAPI";
 import { getSprite } from "../utils/getSprite";
 import capitalize from "../utils/capitalize";
 import formatID from "../utils/formatID";
-import fetchEvolutionChain from "../api/getEvolution";
+// import fetchEvolutionChain from "../api/getEvolution";
 
 export default function PokemonDetailPage() {
   const params = useParams();
@@ -48,7 +48,7 @@ export default function PokemonDetailPage() {
   const habitat = species.habitat?.name ?? "unknown";
 
   // Evolution - to be moved
-  const evoChain = species.evolution_chain.url;
+  // const evoChain = species.evolution_chain.url;
 
   return (
     <section className={`h-svh flex flex-col p-8 bg-stone-200`}>
@@ -82,7 +82,7 @@ export default function PokemonDetailPage() {
         <article></article>
 
         {/* Evolving */}
-        <h3>Evolution chain: {evoChain}</h3>
+        {/* <h3>Evolution chain: {evoChain}</h3> */}
         <article></article>
       </div>
     </section>
