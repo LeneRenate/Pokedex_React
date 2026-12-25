@@ -4,6 +4,7 @@ import { fetchPokemon, fetchSpecies } from "../api/axiosPokeAPI";
 import { getSprite } from "../utils/getSprite";
 import capitalize from "../utils/capitalize";
 import formatID from "../utils/formatID";
+import fetchEvolutionChain from "../api/getEvolution";
 
 export default function PokemonDetailPage() {
   const params = useParams();
@@ -46,6 +47,9 @@ export default function PokemonDetailPage() {
 
   const habitat = species.habitat?.name ?? "unknown";
 
+  // Evolution - to be moved
+  const evoChain = species.evolution_chain.url;
+
   return (
     <section className={`h-svh flex flex-col p-8 bg-stone-200`}>
       <div className="flex flex-row space-x-40 items-center">
@@ -57,13 +61,13 @@ export default function PokemonDetailPage() {
 
           <div className="pt-16">
             <p className={`text-4xl`}>{idNo}</p>
-            <h2 className={`font-extrabold text-8xl underline`}>{name}</h2>
+            <h1 className={`font-extrabold text-8xl underline`}>{name}</h1>
           </div>
         </article>
 
         {/* Primary info */}
         <article className={`flex flex-col text-lg leading-8`}>
-          <h3 className="text-xl font-semibold">Primary Info</h3>
+          <h2 className="text-xl font-semibold">Primary Info</h2>
           <p>Type(s): {types.join(", ")}</p>
           <p>Category: {category}</p>
           <p>Height: {height.toFixed(1)} m</p>
@@ -78,6 +82,7 @@ export default function PokemonDetailPage() {
         <article></article>
 
         {/* Evolving */}
+        <h3>Evolution chain: {evoChain}</h3>
         <article></article>
       </div>
     </section>

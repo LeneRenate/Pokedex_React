@@ -18,7 +18,4 @@ async function fetchSpecies(id) {
   return await res.json();
 }
 
-// fetchPokemon(7);
-// fetchPokemon("weedle");
-
 export { BASE_URL, IMG_URL, fetchPokemon, fetchSpecies };

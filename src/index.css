@@ -3,6 +3,13 @@
 :root {
   --darkTxt: rgb(45, 45, 45);
   --lightTxt: #fff;
+  --headerTxt: just another hand, sans-serif;
+  --secTxt: delius, sans-serif;
+  --background: #ddeade;
+  --pokeball-light: #d86d62;
+  --pokeball-dark: #db3d2f;
+
+  /* Type-colors, from the series + darker version for border */
   --grass: #9bcc50;
   --grass-border: #638a28;
   --fire: #fd7d24;
@@ -39,12 +46,21 @@
   --steel-border: #628384;
   --dark: #707070;
   --dark-border: #404040;
-  --background: #ddeade;
-  --pokeball-light: #d86d62;
-  --pokeball-dark: #db3d2f;
 }
 
 body {
   width: 100%;
   background-color: snow;
 }
+
+/* .delius-regular {
+  font-family: "Delius", cursive;
+  font-weight: 400;
+  font-style: normal;
+} */
+
+/* .just-another-hand-regular {
+  font-family: "Just Another Hand", cursive;
+  font-weight: 400;
+  font-style: normal;
+} */

@@ -1,13 +1,30 @@
+/* clamp(min, ideal, max) */
+
 .wholeHeader {
+  height: 8rem;
+  padding: 2rem, 1rem;
+  /* padding-inline: 2rem;
+  padding-block: 1rem;*/
+
   background-image: url("../assets/PokedexPattern.png");
   background-size: 50svh;
   background-color: var(--background);
   border-bottom: 1.5px solid var(--darkTxt);
 }
 
-.pageTitle {
-  font-size: 3rem;
-  letter-spacing: 5;
+.logoWrapper {
+  height: 90%;
+  width: auto;
+}
+
+.pokedexImg {
+  height: 100%;
+  width: auto;
+}
+
+.logoImg {
+  height: 100%;
+  width: auto;
 }
 
 .keyP {
