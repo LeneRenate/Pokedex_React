@@ -5,9 +5,9 @@ import { Link } from "react-router-dom";
 
 export default function LogoTitle() {
   return (
-    <>
-      <Link to="/">
-        <div className={styles.logoWrapper}>
+    <div className="h-9/10 flex justify-between items-center">
+      <Link to="/" className="h-full">
+        <div className={`${styles.logoWrapper}`}>
           <img
             src={pokedexImg}
             alt="pokedex from the TV show"
@@ -20,11 +20,11 @@ export default function LogoTitle() {
       TODO:
       Make a better alternative for broken image - Big text, type H1
       */}
-      <Link to="/">
-        <div className={styles.logoWrapper}>
+      <Link to="/" className="h-full">
+        <div className={`${styles.logoWrapper}`}>
           <img src={logoImg} alt="PokéDex" className={styles.logoImg} />
         </div>
       </Link>
-    </>
+    </div>
   );
 }
